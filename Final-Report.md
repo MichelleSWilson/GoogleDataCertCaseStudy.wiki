@@ -10,7 +10,7 @@ At the time of this release, data was available for years 1997 through 2020 for 
 Due to the nature of the file, Tableau Prep was used to clean and aggregate data. There is minimal chance for human error since the data comes from a known, trusted, public data source (the Bureau of Economic Analysis is a federal government agency). The data was cleaned by pivoting data, renaming variables, and combining some variables contained within fields. The full process has been summarized in the “Data Cleaning Process” and subsequent view.
 
 ## Analysis
-The director was interested in several different data visualizations that could help answer questions:
+The director was interested in several different data visualizations that could help answer questions (visit https://public.tableau.com/app/profile/michelle.wilson8135 for data visualizations):
 
 * The top household consumption expenditure by each state and year.
 
@@ -30,11 +30,11 @@ The director was interested in several different data visualizations that could 
 
 * Primary categories of household consumption expenditure distributions by state and by year.
 
-     _`Tile Map`_
+     _`Tile Map - forthcoming`_
 
 * Primary categories of health consumption expenditure distributions by state and by year.
 
-     _`Tile Map`_
+     _`Tile Map - forthcoming`_
 
 
 The data was able to solve the following questions. 
