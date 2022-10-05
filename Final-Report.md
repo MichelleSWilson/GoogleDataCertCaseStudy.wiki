@@ -14,27 +14,23 @@ The director was interested in several different data visualizations that could 
 
 * The top household consumption expenditure by each state and year.
 
-     _`Distribution of Household Consumption Expenditures`_
+     _`State Consumption Expenditures; Appendix G - Share of Top Household Consumption Expenditures`_
 
 * The top household consumption expenditure by each state and year.
 
-     _`Distribution of Health Consumption Expenditures`_
+     _`State Consumption Expenditures`_
 
 * Household consumption expenditure rankings by state, type, spending, and by year.
 
-     _`Household Consumption Expenditure Rankings by State`_
+     _`Appendix C - Household Consumption Expenditure Rankings by State`_
 
 * Health consumption expenditure rankings by state, type, spending, and by year.
 
-     _`Health Consumption Expenditure Rankings by State`_
+     _`Appendix D - Health Consumption Expenditure Rankings by State`_
 
-* Primary categories of household consumption expenditure distributions by state and by year.
+* Primary category of household consumption expenditure distributions by state and by year.
 
-     _`Tile Map - forthcoming`_
-
-* Primary categories of health consumption expenditure distributions by state and by year.
-
-     _`Tile Map - forthcoming`_
+     _`Appendix G - Map - Share of Top Household Consumption Expenditure_
 
 
 The data was able to solve the following questions. 
@@ -69,6 +65,8 @@ This is unsurprising given the rate of health care spending growth experienced o
 To continue the mission of Wonk Policy, it will be imperative for the non-profit to dive further into this information to understand how these expenditures vary, if any, on a per capita basis by state and to compare findings alongside other publicly available information from the U.S. Census Bureau. 
 - Per capita spending can be created by using annual Census population data published in the "POP-EST charts" [https://www.census.gov/data/tables/time-series/demo/popest/2020s-state-total.html].
 - Additional census information, such as selected social, economic, and housing characteristics, can be used from the American Community Survey data; either 1-year or 5-year estimates [https://www.census.gov/programs-surveys/acs/data.html]
+
+In addition, it will be necessary to work with UX designers and key stakeholders to discuss the top data viz to condense data on this website. 
 
 ### Data Visualization and Report Format Ideas: 
 * Report format: GitHub format used by Isabella Peel 
