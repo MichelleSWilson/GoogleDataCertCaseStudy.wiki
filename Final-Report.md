@@ -30,7 +30,7 @@ The director was interested in several different data visualizations that could 
 
 * Primary category of household consumption expenditure distributions by state and by year.
 
-     _`Appendix G - Map - Share of Top Household Consumption Expenditure_
+     _`Appendix G - Map - Share of Top Household Consumption Expenditure`_
 
 
 The data was able to solve the following questions. 
