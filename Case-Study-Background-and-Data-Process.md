@@ -12,6 +12,8 @@ In addition, the director wants us to answer the following three questions for 2
 * How many states had over 50% of their health consumption expenditures due to hospital spending?
 * What was the category with the largest health consumption expenditure?
 
+The director would like a variety of data visualizations produced for the team and volunteer UX designers to determine which are the most beneficial for the policy discussions. Additional visualizations beyond one summary file, that the director knows may not answer all the above questions, should be created as appendices.
+
 ## About the Company
 Wonk Policy is a new non-profit health policy consultancy firm established in 2022. Its mission is to provide ongoing, effective data visualizations that compare large funding and payment mechanisms across states. The “wonks” are volunteers who have a passion to showcase data to help state agencies, other non-profit organizations, academia, and policymakers. 
 
