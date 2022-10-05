@@ -47,6 +47,9 @@ The data was able to solve the following questions.
 
      _`Hospital spending `_
 
+
+The director had also requested that a variety of data visualizations be produced for the team and volunteer UX designers to determine which are the most beneficial for policy discussions. Additional visualizations beyond one summary file, that the director knows may not answer all the above questions, should be created as appendices.
+
 ## Conclusion
 The largest share of 2020 household consumption expenditures is for health-related expenditures; primarily for hospital expenditures. 
 
