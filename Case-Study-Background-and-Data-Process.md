@@ -2,7 +2,7 @@
 You are a data analyst working to demonstrate the variance in spending between states’ primary household consumption expenditures. Your director is interested in your team visually displaying: 
 * The top household consumption expenditure by each state and year.
 * Household consumption expenditure rankings by state, type, spending, and by year.
-* Primary categories of household consumption expenditure distributions by state and by year.
+* Primary category of household consumption expenditure distributions by state and by year.
 * Health consumption expenditure rankings by state, type, spending, and by year.
 
 Based on these visualizations, the director believes we will be able to contribute to policy discussions on both the state-level and national perspective by providing state-level and comparisons by state.
